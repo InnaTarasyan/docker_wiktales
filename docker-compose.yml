@@ -1,0 +1,48 @@
+version: "3.9"
+
+services:
+
+  app:
+    build:
+      context: .
+      dockerfile: docker/php/Dockerfile
+    container_name: wiktales_app
+    volumes:
+      - ./src:/var/www
+    networks:
+      - wiktales
+
+  nginx:
+    image: nginx:latest
+    container_name: wiktales_nginx
+    ports:
+      - "9090:80"
+    volumes:
+      - ./src:/var/www
+      - ./docker/nginx:/etc/nginx/conf.d
+    depends_on:
+      - app
+    networks:
+      - wiktales
+
+  db:
+    image: mysql:8.0
+    container_name: wiktales_db
+    restart: always
+    environment:
+      MYSQL_DATABASE: wiktales
+      MYSQL_ROOT_PASSWORD: root
+      MYSQL_USER: wiktales
+      MYSQL_PASSWORD: root
+    ports:
+      - "3307:3306"
+    volumes:
+      - dbdata:/var/lib/mysql
+    networks:
+      - wiktales
+
+networks:
+  wiktales:
+
+volumes:
+  dbdata:
