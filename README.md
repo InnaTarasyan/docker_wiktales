@@ -1,5 +1,17 @@
 # docker_wiktales
 
+## Project overview
+
+**Wiktales** is a Laravel/PHP web application that serves a collection of tales/stories with sections, topics, and answers, rendered through Blade views and styled assets.  
+The app exposes an HTTP site (behind nginx) on port **9090** and uses **MySQL 8.0** as its database.
+
+- **Backend framework**: Laravel (PHP 8.3)
+- **Web server**: nginx (as a separate container)
+- **Database**: MySQL 8.0
+- **Frontend**: Blade templates + CSS/JS built via the Laravel tooling defined in `package.json` / `vite.config.js`
+
+The project is containerized using Docker so it can be run consistently on Linux and Windows (with Docker Desktop), and can also be shipped as self‑contained Docker images.
+
 ## Running the project on another machine (Linux → Windows)
 
 This project can be moved and run on another machine (for example from Linux to Windows 10 with Docker Desktop) in **two different ways**:
@@ -158,4 +170,112 @@ Images contain **both the runtime and the application code/configs**. To move th
   - You are okay with rebuilding the image whenever the code changes.
 
 For moving your site from Linux to Windows and running it with **only image files**, Variant B is the one being used now.
+
+---
+
+## Repository structure (high level)
+
+Key directories and files:
+
+- **`src/`**: Laravel application root
+  - `app/` – application logic (controllers, models, services, console commands, providers)
+  - `bootstrap/` – framework bootstrap files
+  - `config/` – Laravel configuration (app, database, mail, etc.)
+  - `database/` – migrations, seeders, and factories
+  - `public/` – web root (entry `index.php`, public assets, storage symlink)
+  - `resources/` – Blade views, CSS, JS, and other front‑end assets
+  - `routes/` – route definitions (e.g. `web.php`)
+  - `storage/` – logs, cache, uploaded/generated files, imported tales and covers
+  - `vendor/` – PHP dependencies installed by Composer
+  - `artisan` – Laravel CLI entry point
+- **`docker/`**
+  - `php/Dockerfile` – builds the PHP‑FPM / Laravel app image (`wiktales-app:latest`)
+  - `nginx/app.conf` – nginx virtual host configuration
+  - `nginx/Dockerfile` – builds the nginx image (`wiktales-nginx:latest`) with config + static assets
+- **`docker-compose.yml`** – defines the `app`, `nginx`, and `db` (MySQL) services and shared network
+- **`wiktales_app_image.tar`** – exported Docker image file for the app (`wiktales-app:latest`)
+- **`wiktales_nginx_image.tar`** – exported Docker image file for nginx (`wiktales-nginx:latest`)
+
+---
+
+## Running locally on Linux (development)
+
+Prerequisites:
+
+- Docker Engine + Docker Compose plugin installed on your Linux machine.
+
+Steps:
+
+1. From the project root:
+   ```bash
+   docker compose up -d
+   ```
+2. This will:
+   - Build (if needed) and start:
+     - `wiktales_app` (PHP‑FPM + Laravel code)
+     - `wiktales_nginx` (nginx reverse proxy, port `9090`)
+     - `wiktales_db` (MySQL 8.0, port `3307` on the host)
+3. Open the site in your browser:
+   ```text
+   http://localhost:9090/
+   ```
+4. To stop:
+   ```bash
+   docker compose down
+   ```
+
+> Note: for active development you may prefer the “bind mount” setup (Variant A) so code changes on host are immediately visible inside the containers.
+
+---
+
+## Running on another machine using only images (Linux → Windows 10)
+
+When using **Variant B (self‑contained images)** you can move and run the app on another machine using only the exported image files:
+
+1. Copy the following files from this repository to the target machine:
+   - `wiktales_app_image.tar`
+   - `wiktales_nginx_image.tar`
+2. On the target machine (Windows 10 with Docker Desktop), open PowerShell and load the images:
+   ```bash
+   docker load -i wiktales_app_image.tar
+   docker load -i wiktales_nginx_image.tar
+   ```
+3. Create the `wiktales` Docker network if it does not exist:
+   ```bash
+   docker network create wiktales
+   ```
+4. Start the MySQL database:
+   ```bash
+   docker run -d --name wiktales_db --network wiktales ^
+     -e MYSQL_DATABASE=wiktales ^
+     -e MYSQL_ROOT_PASSWORD=root ^
+     -e MYSQL_USER=wiktales ^
+     -e MYSQL_PASSWORD=root ^
+     -p 3307:3306 mysql:8.0
+   ```
+5. Start the PHP application container:
+   ```bash
+   docker run -d --name wiktales_app --network wiktales wiktales-app:latest
+   ```
+6. Start the nginx container:
+   ```bash
+   docker run -d --name wiktales_nginx --network wiktales -p 9090:80 wiktales-nginx:latest
+   ```
+7. Open the site in a browser on the target machine:
+   ```text
+   http://localhost:9090/
+   ```
+
+Stopping and restarting:
+
+- **Stop all**:
+  ```bash
+  docker stop wiktales_nginx wiktales_app wiktales_db
+  ```
+- **Start again**:
+  ```bash
+  docker start wiktales_db
+  docker start wiktales_app
+  docker start wiktales_nginx
+  ```
 
