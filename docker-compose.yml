@@ -6,20 +6,19 @@ services:
     build:
       context: .
       dockerfile: docker/php/Dockerfile
+    image: wiktales-app:latest
     container_name: wiktales_app
-    volumes:
-      - ./src:/var/www
     networks:
       - wiktales
 
   nginx:
-    image: nginx:latest
+    build:
+      context: .
+      dockerfile: docker/nginx/Dockerfile
+    image: wiktales-nginx:latest
     container_name: wiktales_nginx
     ports:
       - "9090:80"
-    volumes:
-      - ./src:/var/www
-      - ./docker/nginx:/etc/nginx/conf.d
     depends_on:
       - app
     networks:
