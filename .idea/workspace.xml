@@ -1,117 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
   <component name="ChangeListManager">
-    <list default="true" id="142f418c-77ee-4755-85a1-9ce053592096" name="Default" comment="">
-      <change type="MODIFICATION" beforePath="$PROJECT_DIR$/src/public/favicon.ico" afterPath="$PROJECT_DIR$/src/public/favicon.ico" />
-      <change type="MODIFICATION" beforePath="$PROJECT_DIR$/src/storage/tales/1-Fortinbras ist gekommen.docx" afterPath="$PROJECT_DIR$/src/storage/tales/1-Fortinbras ist gekommen.docx" />
-      <change type="MODIFICATION" beforePath="$PROJECT_DIR$/src/storage/tales/1-Weiße Stirn. Grenze.docx" afterPath="$PROJECT_DIR$/src/storage/tales/1-Weiße Stirn. Grenze.docx" />
-      <change type="MODIFICATION" beforePath="$PROJECT_DIR$/src/storage/tales/1.Im Gesetzkörper (Säule und Mond) .docx" afterPath="$PROJECT_DIR$/src/storage/tales/1.Im Gesetzkörper (Säule und Mond) .docx" />
-      <change type="MODIFICATION" beforePath="$PROJECT_DIR$/src/storage/tales/1.Ритмы поднебесной .doc" afterPath="$PROJECT_DIR$/src/storage/tales/1.Ритмы поднебесной .doc" />
-      <change type="MODIFICATION" beforePath="$PROJECT_DIR$/src/storage/tales/2-Blauenstadt.docx" afterPath="$PROJECT_DIR$/src/storage/tales/2-Blauenstadt.docx" />
-      <change type="MODIFICATION" beforePath="$PROJECT_DIR$/src/storage/tales/2-Velichan.docx" afterPath="$PROJECT_DIR$/src/storage/tales/2-Velichan.docx" />
-      <change type="MODIFICATION" beforePath="$PROJECT_DIR$/src/storage/tales/2.Melisanda .docx" afterPath="$PROJECT_DIR$/src/storage/tales/2.Melisanda .docx" />
-      <change type="MODIFICATION" beforePath="$PROJECT_DIR$/src/storage/tales/2.Драконья гора .docx" afterPath="$PROJECT_DIR$/src/storage/tales/2.Драконья гора .docx" />
-      <change type="MODIFICATION" beforePath="$PROJECT_DIR$/src/storage/tales/3-Blick werfen der Mond,Herr Oberst!.docx" afterPath="$PROJECT_DIR$/src/storage/tales/3-Blick werfen der Mond,Herr Oberst!.docx" />
-      <change type="MODIFICATION" beforePath="$PROJECT_DIR$/src/storage/tales/3.Berchtesgaden .docx" afterPath="$PROJECT_DIR$/src/storage/tales/3.Berchtesgaden .docx" />
-      <change type="MODIFICATION" beforePath="$PROJECT_DIR$/src/storage/tales/3.Пороги Луны .docx" afterPath="$PROJECT_DIR$/src/storage/tales/3.Пороги Луны .docx" />
-      <change type="MODIFICATION" beforePath="$PROJECT_DIR$/src/storage/tales/4.Krähen Freiheit .docx" afterPath="$PROJECT_DIR$/src/storage/tales/4.Krähen Freiheit .docx" />
-      <change type="MODIFICATION" beforePath="$PROJECT_DIR$/src/storage/tales/4.Плесень в Храме .docx" afterPath="$PROJECT_DIR$/src/storage/tales/4.Плесень в Храме .docx" />
-      <change type="MODIFICATION" beforePath="$PROJECT_DIR$/src/storage/tales/5.Anadyr .docx" afterPath="$PROJECT_DIR$/src/storage/tales/5.Anadyr .docx" />
-      <change type="MODIFICATION" beforePath="$PROJECT_DIR$/src/storage/tales/5.Пленэр .docx" afterPath="$PROJECT_DIR$/src/storage/tales/5.Пленэр .docx" />
-      <change type="MODIFICATION" beforePath="$PROJECT_DIR$/src/storage/tales/6.Малые формы .docx" afterPath="$PROJECT_DIR$/src/storage/tales/6.Малые формы .docx" />
-      <change type="MODIFICATION" beforePath="$PROJECT_DIR$/src/storage/tales/7.Либретто .docx" afterPath="$PROJECT_DIR$/src/storage/tales/7.Либретто .docx" />
-      <change type="MODIFICATION" beforePath="$PROJECT_DIR$/src/storage/tales/8.Романтический хулиган .docx" afterPath="$PROJECT_DIR$/src/storage/tales/8.Романтический хулиган .docx" />
-      <change type="MODIFICATION" beforePath="$PROJECT_DIR$/src/storage/tales/covers/8romanticeskii-xuligan-2-cover.png" afterPath="$PROJECT_DIR$/src/storage/tales/covers/8romanticeskii-xuligan-2-cover.png" />
-      <change type="MODIFICATION" beforePath="$PROJECT_DIR$/src/storage/tales/covers/8romanticeskii-xuligan-cover.png" afterPath="$PROJECT_DIR$/src/storage/tales/covers/8romanticeskii-xuligan-cover.png" />
-      <change type="MODIFICATION" beforePath="$PROJECT_DIR$/src/storage/tales/covers/aeroport-2-cover.jpeg" afterPath="$PROJECT_DIR$/src/storage/tales/covers/aeroport-2-cover.jpeg" />
-      <change type="MODIFICATION" beforePath="$PROJECT_DIR$/src/storage/tales/covers/aeroport-cover.jpeg" afterPath="$PROJECT_DIR$/src/storage/tales/covers/aeroport-cover.jpeg" />
-      <change type="MODIFICATION" beforePath="$PROJECT_DIR$/src/storage/tales/covers/aeroport21-cover.jpeg" afterPath="$PROJECT_DIR$/src/storage/tales/covers/aeroport21-cover.jpeg" />
-      <change type="MODIFICATION" beforePath="$PROJECT_DIR$/src/storage/tales/covers/anadyr-2-cover.jpeg" afterPath="$PROJECT_DIR$/src/storage/tales/covers/anadyr-2-cover.jpeg" />
-      <change type="MODIFICATION" beforePath="$PROJECT_DIR$/src/storage/tales/covers/anadyr-cover.jpeg" afterPath="$PROJECT_DIR$/src/storage/tales/covers/anadyr-cover.jpeg" />
-      <change type="MODIFICATION" beforePath="$PROJECT_DIR$/src/storage/tales/covers/argonauten-2-cover.jpeg" afterPath="$PROJECT_DIR$/src/storage/tales/covers/argonauten-2-cover.jpeg" />
-      <change type="MODIFICATION" beforePath="$PROJECT_DIR$/src/storage/tales/covers/argonauten-cover.jpeg" afterPath="$PROJECT_DIR$/src/storage/tales/covers/argonauten-cover.jpeg" />
-      <change type="MODIFICATION" beforePath="$PROJECT_DIR$/src/storage/tales/covers/belolobyi-rubez-2-cover.jpeg" afterPath="$PROJECT_DIR$/src/storage/tales/covers/belolobyi-rubez-2-cover.jpeg" />
-      <change type="MODIFICATION" beforePath="$PROJECT_DIR$/src/storage/tales/covers/belolobyi-rubez-cover.jpeg" afterPath="$PROJECT_DIR$/src/storage/tales/covers/belolobyi-rubez-cover.jpeg" />
-      <change type="MODIFICATION" beforePath="$PROJECT_DIR$/src/storage/tales/covers/berchestcaden-2-cover.png" afterPath="$PROJECT_DIR$/src/storage/tales/covers/berchestcaden-2-cover.png" />
-      <change type="MODIFICATION" beforePath="$PROJECT_DIR$/src/storage/tales/covers/berchestcaden-cover.png" afterPath="$PROJECT_DIR$/src/storage/tales/covers/berchestcaden-cover.png" />
-      <change type="MODIFICATION" beforePath="$PROJECT_DIR$/src/storage/tales/covers/blauenstadt-2-cover.png" afterPath="$PROJECT_DIR$/src/storage/tales/covers/blauenstadt-2-cover.png" />
-      <change type="MODIFICATION" beforePath="$PROJECT_DIR$/src/storage/tales/covers/blauenstadt-cover.png" afterPath="$PROJECT_DIR$/src/storage/tales/covers/blauenstadt-cover.png" />
-      <change type="MODIFICATION" beforePath="$PROJECT_DIR$/src/storage/tales/covers/bliki-na-vode-2-cover.png" afterPath="$PROJECT_DIR$/src/storage/tales/covers/bliki-na-vode-2-cover.png" />
-      <change type="MODIFICATION" beforePath="$PROJECT_DIR$/src/storage/tales/covers/bliki-na-vode-cover.png" afterPath="$PROJECT_DIR$/src/storage/tales/covers/bliki-na-vode-cover.png" />
-      <change type="MODIFICATION" beforePath="$PROJECT_DIR$/src/storage/tales/covers/der-drachen-handgemenge-im-grenzgebeit-2-cover.jpeg" afterPath="$PROJECT_DIR$/src/storage/tales/covers/der-drachen-handgemenge-im-grenzgebeit-2-cover.jpeg" />
-      <change type="MODIFICATION" beforePath="$PROJECT_DIR$/src/storage/tales/covers/der-drachen-handgemenge-im-grenzgebeit-cover.jpeg" afterPath="$PROJECT_DIR$/src/storage/tales/covers/der-drachen-handgemenge-im-grenzgebeit-cover.jpeg" />
-      <change type="MODIFICATION" beforePath="$PROJECT_DIR$/src/storage/tales/covers/die-postamdt-76-2-cover.png" afterPath="$PROJECT_DIR$/src/storage/tales/covers/die-postamdt-76-2-cover.png" />
-      <change type="MODIFICATION" beforePath="$PROJECT_DIR$/src/storage/tales/covers/die-postamdt-76-cover.png" afterPath="$PROJECT_DIR$/src/storage/tales/covers/die-postamdt-76-cover.png" />
-      <change type="MODIFICATION" beforePath="$PROJECT_DIR$/src/storage/tales/covers/drakonia-gora-2-cover.png" afterPath="$PROJECT_DIR$/src/storage/tales/covers/drakonia-gora-2-cover.png" />
-      <change type="MODIFICATION" beforePath="$PROJECT_DIR$/src/storage/tales/covers/drakonia-gora-cover.png" afterPath="$PROJECT_DIR$/src/storage/tales/covers/drakonia-gora-cover.png" />
-      <change type="MODIFICATION" beforePath="$PROJECT_DIR$/src/storage/tales/covers/dvizenie-v-pustote-ulrix-cover.jpeg" afterPath="$PROJECT_DIR$/src/storage/tales/covers/dvizenie-v-pustote-ulrix-cover.jpeg" />
-      <change type="MODIFICATION" beforePath="$PROJECT_DIR$/src/storage/tales/covers/favn-2-cover.jpeg" afterPath="$PROJECT_DIR$/src/storage/tales/covers/favn-2-cover.jpeg" />
-      <change type="MODIFICATION" beforePath="$PROJECT_DIR$/src/storage/tales/covers/favn-cover.jpeg" afterPath="$PROJECT_DIR$/src/storage/tales/covers/favn-cover.jpeg" />
-      <change type="MODIFICATION" beforePath="$PROJECT_DIR$/src/storage/tales/covers/fortinbras-ist-gekommen-2-cover.jpeg" afterPath="$PROJECT_DIR$/src/storage/tales/covers/fortinbras-ist-gekommen-2-cover.jpeg" />
-      <change type="MODIFICATION" beforePath="$PROJECT_DIR$/src/storage/tales/covers/fortinbras-ist-gekommen-cover.jpeg" afterPath="$PROJECT_DIR$/src/storage/tales/covers/fortinbras-ist-gekommen-cover.jpeg" />
-      <change type="MODIFICATION" beforePath="$PROJECT_DIR$/src/storage/tales/covers/gonec-2-cover.png" afterPath="$PROJECT_DIR$/src/storage/tales/covers/gonec-2-cover.png" />
-      <change type="MODIFICATION" beforePath="$PROJECT_DIR$/src/storage/tales/covers/gonec-cover.png" afterPath="$PROJECT_DIR$/src/storage/tales/covers/gonec-cover.png" />
-      <change type="MODIFICATION" beforePath="$PROJECT_DIR$/src/storage/tales/covers/i-vosxodit-solnce-kegen-dlia-teatra-no-2-cover.jpeg" afterPath="$PROJECT_DIR$/src/storage/tales/covers/i-vosxodit-solnce-kegen-dlia-teatra-no-2-cover.jpeg" />
-      <change type="MODIFICATION" beforePath="$PROJECT_DIR$/src/storage/tales/covers/i-vosxodit-solnce-kegen-dlia-teatra-no-cover.jpeg" afterPath="$PROJECT_DIR$/src/storage/tales/covers/i-vosxodit-solnce-kegen-dlia-teatra-no-cover.jpeg" />
-      <change type="MODIFICATION" beforePath="$PROJECT_DIR$/src/storage/tales/covers/kirki-2-cover.jpeg" afterPath="$PROJECT_DIR$/src/storage/tales/covers/kirki-2-cover.jpeg" />
-      <change type="MODIFICATION" beforePath="$PROJECT_DIR$/src/storage/tales/covers/kirki-cover.jpeg" afterPath="$PROJECT_DIR$/src/storage/tales/covers/kirki-cover.jpeg" />
-      <change type="MODIFICATION" beforePath="$PROJECT_DIR$/src/storage/tales/covers/leitenant-2-cover.jpeg" afterPath="$PROJECT_DIR$/src/storage/tales/covers/leitenant-2-cover.jpeg" />
-      <change type="MODIFICATION" beforePath="$PROJECT_DIR$/src/storage/tales/covers/leitenant-cover.jpeg" afterPath="$PROJECT_DIR$/src/storage/tales/covers/leitenant-cover.jpeg" />
-      <change type="MODIFICATION" beforePath="$PROJECT_DIR$/src/storage/tales/covers/libretto-2-cover.png" afterPath="$PROJECT_DIR$/src/storage/tales/covers/libretto-2-cover.png" />
-      <change type="MODIFICATION" beforePath="$PROJECT_DIR$/src/storage/tales/covers/libretto-cover.png" afterPath="$PROJECT_DIR$/src/storage/tales/covers/libretto-cover.png" />
-      <change type="MODIFICATION" beforePath="$PROJECT_DIR$/src/storage/tales/covers/luna-i-stolb-v-tele-zakona-2-cover.jpeg" afterPath="$PROJECT_DIR$/src/storage/tales/covers/luna-i-stolb-v-tele-zakona-2-cover.jpeg" />
-      <change type="MODIFICATION" beforePath="$PROJECT_DIR$/src/storage/tales/covers/luna-i-stolb-v-tele-zakona-cover.jpeg" afterPath="$PROJECT_DIR$/src/storage/tales/covers/luna-i-stolb-v-tele-zakona-cover.jpeg" />
-      <change type="MODIFICATION" beforePath="$PROJECT_DIR$/src/storage/tales/covers/malye-formy-2-cover.png" afterPath="$PROJECT_DIR$/src/storage/tales/covers/malye-formy-2-cover.png" />
-      <change type="MODIFICATION" beforePath="$PROJECT_DIR$/src/storage/tales/covers/malye-formy-cover.png" afterPath="$PROJECT_DIR$/src/storage/tales/covers/malye-formy-cover.png" />
-      <change type="MODIFICATION" beforePath="$PROJECT_DIR$/src/storage/tales/covers/mecta-dvorniagi-2-cover.png" afterPath="$PROJECT_DIR$/src/storage/tales/covers/mecta-dvorniagi-2-cover.png" />
-      <change type="MODIFICATION" beforePath="$PROJECT_DIR$/src/storage/tales/covers/mecta-dvorniagi-cover.png" afterPath="$PROJECT_DIR$/src/storage/tales/covers/mecta-dvorniagi-cover.png" />
-      <change type="MODIFICATION" beforePath="$PROJECT_DIR$/src/storage/tales/covers/melisanda-popytka-odnoi-reabilitacii-2-cover.png" afterPath="$PROJECT_DIR$/src/storage/tales/covers/melisanda-popytka-odnoi-reabilitacii-2-cover.png" />
-      <change type="MODIFICATION" beforePath="$PROJECT_DIR$/src/storage/tales/covers/melisanda-popytka-odnoi-reabilitacii-cover.png" afterPath="$PROJECT_DIR$/src/storage/tales/covers/melisanda-popytka-odnoi-reabilitacii-cover.png" />
-      <change type="MODIFICATION" beforePath="$PROJECT_DIR$/src/storage/tales/covers/my-test-tale-2-cover.jpeg" afterPath="$PROJECT_DIR$/src/storage/tales/covers/my-test-tale-2-cover.jpeg" />
-      <change type="MODIFICATION" beforePath="$PROJECT_DIR$/src/storage/tales/covers/my-test-tale-cover.jpeg" afterPath="$PROJECT_DIR$/src/storage/tales/covers/my-test-tale-cover.jpeg" />
-      <change type="MODIFICATION" beforePath="$PROJECT_DIR$/src/storage/tales/covers/na-arene-2-cover.png" afterPath="$PROJECT_DIR$/src/storage/tales/covers/na-arene-2-cover.png" />
-      <change type="MODIFICATION" beforePath="$PROJECT_DIR$/src/storage/tales/covers/na-arene-cover.png" afterPath="$PROJECT_DIR$/src/storage/tales/covers/na-arene-cover.png" />
-      <change type="MODIFICATION" beforePath="$PROJECT_DIR$/src/storage/tales/covers/oglavlenie-2-cover.jpeg" afterPath="$PROJECT_DIR$/src/storage/tales/covers/oglavlenie-2-cover.jpeg" />
-      <change type="MODIFICATION" beforePath="$PROJECT_DIR$/src/storage/tales/covers/oglavlenie-cover.jpeg" afterPath="$PROJECT_DIR$/src/storage/tales/covers/oglavlenie-cover.jpeg" />
-      <change type="MODIFICATION" beforePath="$PROJECT_DIR$/src/storage/tales/covers/oh-moon-gimn-2-cover.png" afterPath="$PROJECT_DIR$/src/storage/tales/covers/oh-moon-gimn-2-cover.png" />
-      <change type="MODIFICATION" beforePath="$PROJECT_DIR$/src/storage/tales/covers/oh-moon-gimn-cover.png" afterPath="$PROJECT_DIR$/src/storage/tales/covers/oh-moon-gimn-cover.png" />
-      <change type="MODIFICATION" beforePath="$PROJECT_DIR$/src/storage/tales/covers/paromshhik-2-cover.jpeg" afterPath="$PROJECT_DIR$/src/storage/tales/covers/paromshhik-2-cover.jpeg" />
-      <change type="MODIFICATION" beforePath="$PROJECT_DIR$/src/storage/tales/covers/paromshhik-cover.jpeg" afterPath="$PROJECT_DIR$/src/storage/tales/covers/paromshhik-cover.jpeg" />
-      <change type="MODIFICATION" beforePath="$PROJECT_DIR$/src/storage/tales/covers/plener-2-cover.png" afterPath="$PROJECT_DIR$/src/storage/tales/covers/plener-2-cover.png" />
-      <change type="MODIFICATION" beforePath="$PROJECT_DIR$/src/storage/tales/covers/plener-cover.png" afterPath="$PROJECT_DIR$/src/storage/tales/covers/plener-cover.png" />
-      <change type="MODIFICATION" beforePath="$PROJECT_DIR$/src/storage/tales/covers/plesen-v-xrame-2-cover.png" afterPath="$PROJECT_DIR$/src/storage/tales/covers/plesen-v-xrame-2-cover.png" />
-      <change type="MODIFICATION" beforePath="$PROJECT_DIR$/src/storage/tales/covers/plesen-v-xrame-cover.png" afterPath="$PROJECT_DIR$/src/storage/tales/covers/plesen-v-xrame-cover.png" />
-      <change type="MODIFICATION" beforePath="$PROJECT_DIR$/src/storage/tales/covers/porogi-luny-2-cover.png" afterPath="$PROJECT_DIR$/src/storage/tales/covers/porogi-luny-2-cover.png" />
-      <change type="MODIFICATION" beforePath="$PROJECT_DIR$/src/storage/tales/covers/porogi-luny-cover.png" afterPath="$PROJECT_DIR$/src/storage/tales/covers/porogi-luny-cover.png" />
-      <change type="MODIFICATION" beforePath="$PROJECT_DIR$/src/storage/tales/covers/posle-togo-kak-pivo-okazetsia-polnostiu-otfiltrovannym-ostorozno-razviazat-nitku-udalit-inoe-i-ubrat-tampon-s-poverxnosti-kruzki-sledia-za-tem-ctoby-nenarokom-ne-prosypat-obratno-v-pivo-skopivsiisia-na-tampone-xlopeobraznyi-belesovatyi-osadok-cover.jpeg" afterPath="$PROJECT_DIR$/src/storage/tales/covers/posle-togo-kak-pivo-okazetsia-polnostiu-otfiltrovannym-ostorozno-razviazat-nitku-udalit-inoe-i-ubrat-tampon-s-poverxnosti-kruzki-sledia-za-tem-ctoby-nenarokom-ne-prosypat-obratno-v-pivo-skopivsiisia-na-tampone-xlopeobraznyi-belesovatyi-osadok-cover.jpeg" />
-      <change type="MODIFICATION" beforePath="$PROJECT_DIR$/src/storage/tales/covers/romanticeskii-xuligan-2-cover.png" afterPath="$PROJECT_DIR$/src/storage/tales/covers/romanticeskii-xuligan-2-cover.png" />
-      <change type="MODIFICATION" beforePath="$PROJECT_DIR$/src/storage/tales/covers/romanticeskii-xuligan-cover.png" afterPath="$PROJECT_DIR$/src/storage/tales/covers/romanticeskii-xuligan-cover.png" />
-      <change type="MODIFICATION" beforePath="$PROJECT_DIR$/src/storage/tales/covers/tanec-empusy-2-cover.jpeg" afterPath="$PROJECT_DIR$/src/storage/tales/covers/tanec-empusy-2-cover.jpeg" />
-      <change type="MODIFICATION" beforePath="$PROJECT_DIR$/src/storage/tales/covers/tanec-empusy-cover.jpeg" afterPath="$PROJECT_DIR$/src/storage/tales/covers/tanec-empusy-cover.jpeg" />
-      <change type="MODIFICATION" beforePath="$PROJECT_DIR$/src/storage/tales/covers/trupy-na-mostovoi-2-cover.jpeg" afterPath="$PROJECT_DIR$/src/storage/tales/covers/trupy-na-mostovoi-2-cover.jpeg" />
-      <change type="MODIFICATION" beforePath="$PROJECT_DIR$/src/storage/tales/covers/trupy-na-mostovoi-cover.jpeg" afterPath="$PROJECT_DIR$/src/storage/tales/covers/trupy-na-mostovoi-cover.jpeg" />
-      <change type="MODIFICATION" beforePath="$PROJECT_DIR$/src/storage/tales/covers/vandimenen-eiland-2-cover.jpeg" afterPath="$PROJECT_DIR$/src/storage/tales/covers/vandimenen-eiland-2-cover.jpeg" />
-      <change type="MODIFICATION" beforePath="$PROJECT_DIR$/src/storage/tales/covers/vandimenen-eiland-cover.jpeg" afterPath="$PROJECT_DIR$/src/storage/tales/covers/vandimenen-eiland-cover.jpeg" />
-      <change type="MODIFICATION" beforePath="$PROJECT_DIR$/src/storage/tales/covers/velixan-2-cover.jpeg" afterPath="$PROJECT_DIR$/src/storage/tales/covers/velixan-2-cover.jpeg" />
-      <change type="MODIFICATION" beforePath="$PROJECT_DIR$/src/storage/tales/covers/velixan-cover.jpeg" afterPath="$PROJECT_DIR$/src/storage/tales/covers/velixan-cover.jpeg" />
-      <change type="MODIFICATION" beforePath="$PROJECT_DIR$/src/storage/tales/covers/veronskaia-ulica-subbota-posle-dozdia-2-cover.png" afterPath="$PROJECT_DIR$/src/storage/tales/covers/veronskaia-ulica-subbota-posle-dozdia-2-cover.png" />
-      <change type="MODIFICATION" beforePath="$PROJECT_DIR$/src/storage/tales/covers/veronskaia-ulica-subbota-posle-dozdia-cover.png" afterPath="$PROJECT_DIR$/src/storage/tales/covers/veronskaia-ulica-subbota-posle-dozdia-cover.png" />
-      <change type="MODIFICATION" beforePath="$PROJECT_DIR$/src/storage/tales/covers/volontery-kirki-1-2-cover.jpeg" afterPath="$PROJECT_DIR$/src/storage/tales/covers/volontery-kirki-1-2-cover.jpeg" />
-      <change type="MODIFICATION" beforePath="$PROJECT_DIR$/src/storage/tales/covers/volontery-kirki-1-cover.jpeg" afterPath="$PROJECT_DIR$/src/storage/tales/covers/volontery-kirki-1-cover.jpeg" />
-      <change type="MODIFICATION" beforePath="$PROJECT_DIR$/src/storage/tales/covers/volsebnyi-rog-barmena-2-cover.jpeg" afterPath="$PROJECT_DIR$/src/storage/tales/covers/volsebnyi-rog-barmena-2-cover.jpeg" />
-      <change type="MODIFICATION" beforePath="$PROJECT_DIR$/src/storage/tales/covers/volsebnyi-rog-barmena-cover.jpeg" afterPath="$PROJECT_DIR$/src/storage/tales/covers/volsebnyi-rog-barmena-cover.jpeg" />
-      <change type="MODIFICATION" beforePath="$PROJECT_DIR$/src/storage/tales/covers/volsebnyi-rog-barmena21-cover.jpeg" afterPath="$PROJECT_DIR$/src/storage/tales/covers/volsebnyi-rog-barmena21-cover.jpeg" />
-      <change type="MODIFICATION" beforePath="$PROJECT_DIR$/src/storage/tales/covers/voronia-sloboda-2-cover.jpeg" afterPath="$PROJECT_DIR$/src/storage/tales/covers/voronia-sloboda-2-cover.jpeg" />
-      <change type="MODIFICATION" beforePath="$PROJECT_DIR$/src/storage/tales/covers/voronia-sloboda-cover.jpeg" afterPath="$PROJECT_DIR$/src/storage/tales/covers/voronia-sloboda-cover.jpeg" />
-      <change type="MODIFICATION" beforePath="$PROJECT_DIR$/src/storage/tales/covers/vzglianem-na-lunu-polkovnik-2-cover.jpeg" afterPath="$PROJECT_DIR$/src/storage/tales/covers/vzglianem-na-lunu-polkovnik-2-cover.jpeg" />
-      <change type="MODIFICATION" beforePath="$PROJECT_DIR$/src/storage/tales/covers/vzglianem-na-lunu-polkovnik-cover.jpeg" afterPath="$PROJECT_DIR$/src/storage/tales/covers/vzglianem-na-lunu-polkovnik-cover.jpeg" />
-      <change type="MODIFICATION" beforePath="$PROJECT_DIR$/src/bootstrap/app.php" afterPath="$PROJECT_DIR$/src/bootstrap/app.php" />
-      <change type="MODIFICATION" beforePath="$PROJECT_DIR$/src/bootstrap/cache/.gitignore" afterPath="$PROJECT_DIR$/src/bootstrap/cache/.gitignore" />
-      <change type="MODIFICATION" beforePath="$PROJECT_DIR$/src/bootstrap/providers.php" afterPath="$PROJECT_DIR$/src/bootstrap/providers.php" />
-      <change type="MODIFICATION" beforePath="$PROJECT_DIR$/src/public/.htaccess" afterPath="$PROJECT_DIR$/src/public/.htaccess" />
-      <change type="MODIFICATION" beforePath="$PROJECT_DIR$/src/public/index.php" afterPath="$PROJECT_DIR$/src/public/index.php" />
-      <change type="MODIFICATION" beforePath="$PROJECT_DIR$/src/public/robots.txt" afterPath="$PROJECT_DIR$/src/public/robots.txt" />
-    </list>
+    <list default="true" id="142f418c-77ee-4755-85a1-9ce053592096" name="Default" comment="" />
     <option name="EXCLUDED_CONVERTED_TO_IGNORED" value="true" />
     <option name="TRACKING_ENABLED" value="true" />
     <option name="SHOW_DIALOG" value="false" />
@@ -121,15 +11,32 @@
   </component>
   <component name="ExecutionTargetManager" SELECTED_TARGET="default_target" />
   <component name="FileEditorManager">
-    <leaf />
+    <leaf>
+      <file leaf-file-name="docker-compose.yml" pinned="false" current-in-tab="true">
+        <entry file="file://$PROJECT_DIR$/docker-compose.yml">
+          <provider selected="true" editor-type-id="text-editor">
+            <state relative-caret-position="760">
+              <caret line="38" column="29" lean-forward="true" selection-start-line="38" selection-start-column="29" selection-end-line="38" selection-end-column="29" />
+              <folding />
+            </state>
+          </provider>
+        </entry>
+      </file>
+    </leaf>
   </component>
   <component name="Git.Settings">
-    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/src" />
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+    <option name="RECENT_BRANCH_BY_REPOSITORY">
+      <map>
+        <entry key="$PROJECT_DIR$" value="master" />
+      </map>
+    </option>
   </component>
   <component name="IdeDocumentHistory">
     <option name="CHANGED_PATHS">
       <list>
         <option value="$PROJECT_DIR$/src/.env" />
+        <option value="$PROJECT_DIR$/docker-compose.yml" />
       </list>
     </option>
   </component>
@@ -162,6 +69,8 @@
       <foldersAlwaysOnTop value="true" />
     </navigator>
     <panes>
+      <pane id="Scratches" />
+      <pane id="Scope" />
       <pane id="ProjectPane">
         <subPane>
           <PATH>
@@ -212,8 +121,6 @@
           </PATH>
         </subPane>
       </pane>
-      <pane id="Scratches" />
-      <pane id="Scope" />
     </panes>
   </component>
   <component name="PropertiesComponent">
@@ -315,25 +222,31 @@
       <workItem from="1769706109435" duration="34000" />
       <workItem from="1769706178869" duration="84000" />
       <workItem from="1769706279092" duration="22000" />
+      <workItem from="1769706640059" duration="94000" />
+      <workItem from="1769706756174" duration="161000" />
+      <workItem from="1769804340917" duration="1163000" />
+      <workItem from="1770049833552" duration="641000" />
+      <workItem from="1773319921015" duration="2217000" />
     </task>
     <servers />
   </component>
   <component name="TimeTrackingManager">
-    <option name="totallyTimeSpent" value="1067000" />
+    <option name="totallyTimeSpent" value="5343000" />
   </component>
   <component name="ToolWindowManager">
     <frame x="66" y="69" width="1854" height="1011" extended-state="6" />
+    <editor active="true" />
     <layout>
-      <window_info id="Project" active="true" anchor="left" auto_hide="false" internal_type="DOCKED" type="DOCKED" visible="true" show_stripe_button="true" weight="0.20376523" sideWeight="0.5" order="0" side_tool="false" content_ui="combo" />
+      <window_info id="Project" active="false" anchor="left" auto_hide="false" internal_type="DOCKED" type="DOCKED" visible="true" show_stripe_button="true" weight="0.1738649" sideWeight="0.5" order="0" side_tool="false" content_ui="combo" />
       <window_info id="TODO" active="false" anchor="bottom" auto_hide="false" internal_type="DOCKED" type="DOCKED" visible="false" show_stripe_button="true" weight="0.33" sideWeight="0.5" order="6" side_tool="false" content_ui="tabs" />
       <window_info id="Event Log" active="false" anchor="bottom" auto_hide="false" internal_type="DOCKED" type="DOCKED" visible="false" show_stripe_button="true" weight="0.33" sideWeight="0.5" order="7" side_tool="true" content_ui="tabs" />
       <window_info id="Database" active="false" anchor="right" auto_hide="false" internal_type="DOCKED" type="DOCKED" visible="false" show_stripe_button="true" weight="0.33" sideWeight="0.5" order="3" side_tool="false" content_ui="tabs" />
-      <window_info id="Version Control" active="false" anchor="bottom" auto_hide="false" internal_type="DOCKED" type="DOCKED" visible="false" show_stripe_button="true" weight="0.33" sideWeight="0.5" order="7" side_tool="false" content_ui="tabs" />
       <window_info id="Run" active="false" anchor="bottom" auto_hide="false" internal_type="DOCKED" type="DOCKED" visible="false" show_stripe_button="true" weight="0.33" sideWeight="0.5" order="2" side_tool="false" content_ui="tabs" />
+      <window_info id="Version Control" active="false" anchor="bottom" auto_hide="false" internal_type="DOCKED" type="DOCKED" visible="false" show_stripe_button="true" weight="0.33" sideWeight="0.5" order="7" side_tool="false" content_ui="tabs" />
       <window_info id="Structure" active="false" anchor="left" auto_hide="false" internal_type="DOCKED" type="DOCKED" visible="false" show_stripe_button="true" weight="0.25" sideWeight="0.5" order="1" side_tool="false" content_ui="tabs" />
       <window_info id="Terminal" active="false" anchor="bottom" auto_hide="false" internal_type="DOCKED" type="DOCKED" visible="false" show_stripe_button="true" weight="0.33" sideWeight="0.5" order="7" side_tool="false" content_ui="tabs" />
-      <window_info id="Favorites" active="false" anchor="left" auto_hide="false" internal_type="DOCKED" type="DOCKED" visible="false" show_stripe_button="true" weight="0.33" sideWeight="0.5" order="2" side_tool="true" content_ui="tabs" />
       <window_info id="Debug" active="false" anchor="bottom" auto_hide="false" internal_type="DOCKED" type="DOCKED" visible="false" show_stripe_button="true" weight="0.4" sideWeight="0.5" order="3" side_tool="false" content_ui="tabs" />
+      <window_info id="Favorites" active="false" anchor="left" auto_hide="false" internal_type="DOCKED" type="DOCKED" visible="false" show_stripe_button="true" weight="0.33" sideWeight="0.5" order="2" side_tool="true" content_ui="tabs" />
       <window_info id="Cvs" active="false" anchor="bottom" auto_hide="false" internal_type="DOCKED" type="DOCKED" visible="false" show_stripe_button="true" weight="0.25" sideWeight="0.5" order="4" side_tool="false" content_ui="tabs" />
       <window_info id="Message" active="false" anchor="bottom" auto_hide="false" internal_type="DOCKED" type="DOCKED" visible="false" show_stripe_button="true" weight="0.33" sideWeight="0.5" order="0" side_tool="false" content_ui="tabs" />
       <window_info id="Commander" active="false" anchor="right" auto_hide="false" internal_type="DOCKED" type="DOCKED" visible="false" show_stripe_button="true" weight="0.4" sideWeight="0.5" order="0" side_tool="false" content_ui="tabs" />
@@ -354,6 +267,14 @@
     <watches-manager />
   </component>
   <component name="editorHistoryManager">
+    <entry file="file://$PROJECT_DIR$/docker-compose.yml">
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="0">
+          <caret line="0" column="0" lean-forward="false" selection-start-line="0" selection-start-column="0" selection-end-line="0" selection-end-column="0" />
+          <folding />
+        </state>
+      </provider>
+    </entry>
     <entry file="file://$PROJECT_DIR$/src/.env">
       <provider selected="true" editor-type-id="text-editor">
         <state relative-caret-position="80">
@@ -372,6 +293,41 @@
       <provider selected="true" editor-type-id="text-editor">
         <state relative-caret-position="0">
           <caret line="0" column="0" lean-forward="false" selection-start-line="0" selection-start-column="0" selection-end-line="0" selection-end-column="0" />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/README.md">
+      <provider selected="true" editor-type-id="split-provider[text-editor;markdown-preview-editor]">
+        <state split_layout="SPLIT">
+          <first_editor relative-caret-position="0">
+            <caret line="0" column="0" lean-forward="false" selection-start-line="0" selection-start-column="0" selection-end-line="0" selection-end-column="0" />
+            <folding />
+          </first_editor>
+          <second_editor />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/docker/php/Dockerfile">
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="0">
+          <caret line="0" column="0" lean-forward="false" selection-start-line="0" selection-start-column="0" selection-end-line="0" selection-end-column="0" />
+          <folding />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/docker/nginx/Dockerfile">
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="0">
+          <caret line="0" column="0" lean-forward="false" selection-start-line="0" selection-start-column="0" selection-end-line="0" selection-end-column="0" />
+          <folding />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/docker-compose.yml">
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="760">
+          <caret line="38" column="29" lean-forward="true" selection-start-line="38" selection-start-column="29" selection-end-line="38" selection-end-column="29" />
+          <folding />
         </state>
       </provider>
     </entry>
